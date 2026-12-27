@@ -205,3 +205,4 @@
 2026-12-26	https://permanentsummervoyages.com/destinations/zanzibar/
 2026-12-26	https://permanentsummervoyages.com/fr/destinations/dubai/
 2026-12-26	https://permanentsummervoyages.com/destinations/dubai/
+2026-12-27	https://permanentsummervoyages.com/fr/destinations/oman/
