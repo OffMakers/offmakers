@@ -206,3 +206,12 @@
 2026-12-26	https://permanentsummervoyages.com/fr/destinations/dubai/
 2026-12-26	https://permanentsummervoyages.com/destinations/dubai/
 2026-12-27	https://permanentsummervoyages.com/fr/destinations/oman/
+2026-12-27	https://permanentsummervoyages.com/destinations/oman/
+2026-12-27	https://permanentsummervoyages.com/fr/destinations/thailande/
+2026-12-27	https://permanentsummervoyages.com/destinations/thailand/
+2026-12-27	https://permanentsummervoyages.com/fr/destinations/bali/
+2026-12-27	https://permanentsummervoyages.com/destinations/bali/
+2026-12-27	https://permanentsummervoyages.com/fr/destinations/japon/
+2026-12-27	https://permanentsummervoyages.com/destinations/japan/
+2026-12-27	https://permanentsummervoyages.com/fr/destinations/sri-lanka/
+2026-12-27	https://permanentsummervoyages.com/destinations/sri-lanka/
