@@ -215,3 +215,13 @@
 2026-12-27	https://permanentsummervoyages.com/destinations/japan/
 2026-12-27	https://permanentsummervoyages.com/fr/destinations/sri-lanka/
 2026-12-27	https://permanentsummervoyages.com/destinations/sri-lanka/
+2026-12-29	https://permanentsummervoyages.com/fr/destinations/inde/
+2026-12-29	https://permanentsummervoyages.com/destinations/india/
+2026-12-29	https://permanentsummervoyages.com/fr/destinations/maurice/
+2026-12-29	https://permanentsummervoyages.com/destinations/mauritius/
+2026-12-29	https://permanentsummervoyages.com/fr/destinations/seychelles/
+2026-12-29	https://permanentsummervoyages.com/destinations/seychelles/
+2026-12-29	https://permanentsummervoyages.com/fr/destinations/maldives/
+2026-12-29	https://permanentsummervoyages.com/destinations/maldives/
+2026-12-29	https://permanentsummervoyages.com/fr/inspiration/
+2026-12-29	https://permanentsummervoyages.com/inspiration/
