@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your offsite proposal | OffMakers</title>
+<link rel="icon" href="../explorer/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=Fraunces:opsz,wght@9..144,400;9..144,700&display=swap">
+<style>
+:root{--deep:#202833;--teal:#202833;--acc:#8fb8d9;--sand:#F4EEE1;--cream:#FEFAF1;--sun:#F3C6A9;--coral:#F3C6A9;--ink:#292523;--muted:#6f6862;--disp:Fraunces,Georgia,serif;--body:"DM Sans",system-ui,sans-serif;--name:"Cal Sans","DM Sans",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#d9d4cb}
+body{font-family:var(--body);color:var(--ink);font-weight:300;-webkit-font-smoothing:antialiased}
+.deck{display:flex;flex-direction:column;align-items:center;gap:28px;padding:28px 16px 90px}
+.slide{position:relative;width:min(1180px,100%);aspect-ratio:297/210;background:var(--cream);overflow:hidden;container-type:inline-size;box-shadow:0 18px 50px rgba(32,40,51,.18)}
+.slide>*{position:absolute}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.ph{overflow:hidden;background:var(--sand)}
+.slide>* .ph{position:relative}.slide>* .ph>img{position:absolute;inset:0}
+.d{font-family:var(--disp);font-weight:400;line-height:1.02;letter-spacing:-.01em}
+.eb{font-size:1.05cqw;letter-spacing:.22em;text-transform:uppercase;font-weight:500}
+.p{font-size:1.32cqw;line-height:1.62}
+.foot{left:0;right:0;bottom:0;height:5.4cqw;background:var(--cream);z-index:3;display:flex;align-items:center;justify-content:space-between;padding:0 3.4cqw;font-size:.95cqw;color:var(--muted);letter-spacing:.04em}
+.logo{line-height:0;color:var(--deep)}.logo svg{height:1.7cqw;width:auto;display:block}.logo.big svg{height:2.4cqw}
+.logo.w{color:#FEFAF1}
+.chip{display:inline-block;padding:.35cqw 1cqw;border-radius:99px;font-size:.95cqw;font-weight:500;letter-spacing:.06em}
+.ul{list-style:none}.ul li{position:relative;padding-left:1.8cqw;margin:.55cqw 0;font-size:1.28cqw;line-height:1.45}
+.ul li:before{content:"";position:absolute;left:0;top:.62cqw;width:.75cqw;height:.75cqw;border-radius:50%;background:var(--acc)}
+.ul.sun li:before{background:var(--sun)}
+a.lnk{color:var(--teal);font-weight:500;text-decoration:none;border-bottom:.12cqw solid var(--sun);font-size:1.2cqw}
+.price{font-family:var(--disp);font-size:4.6cqw;color:var(--deep);line-height:1}
+.toolbar{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);display:flex;gap:10px;z-index:9;background:rgba(32,40,51,.94);padding:8px;border-radius:99px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.toolbar a,.toolbar button{font:500 14px var(--body);border:0;border-radius:99px;padding:11px 20px;cursor:pointer;text-decoration:none;color:var(--deep);background:var(--sun)}
+.toolbar .g{background:transparent;color:#fff}
+.err{max-width:560px;margin:15vh auto;text-align:center;font-size:18px;line-height:1.6;padding:20px}
+@media print{
+ @page{size:297mm 210mm;margin:0}
+ html,body{background:#fff}
+ .deck{padding:0;gap:0;display:block}
+ .slide{width:297mm;height:210mm;aspect-ratio:auto;box-shadow:none;page-break-after:always;break-after:page}
+ .toolbar{display:none}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+@media (max-width:700px){.deck{gap:14px;padding:12px 8px 90px}.toolbar a,.toolbar button{padding:10px 14px;font-size:13px}}
+</style>
+</head>
+<body>
+<div class="deck" id="deck"></div>
+<div class="toolbar" id="tb" style="display:none"><button onclick="window.print()" id="tbPdf">Download PDF</button><a href="../book-a-call/" class="g" id="tbCall">Talk to our expert</a></div>
+<script src="../assets/data.js"></script>
+<script>
+(async function(){
+const MEDIA='https://media.permanentsummervoyages.com/venues/';
+const OMW="<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"63 174 569.45 94.95\" fill=\"currentColor\" fill-rule=\"evenodd\" aria-label=\"OffMakers\" role=\"img\"><path transform=\"matrix(1 0 0 1 0 0)\" d=\"M 110.476562 174 C 136.699219 174 157.953125 195.257812 157.953125 221.476562 C 157.953125 247.699219 136.699219 268.953125 110.476562 268.953125 C 84.257812 268.953125 63 247.699219 63 221.476562 C 63 195.257812 84.257812 174 110.476562 174 Z M 107.214844 253.125 C 98.867188 251.808594 90.429688 245.929688 85.914062 238.277344 C 78.90625 226.414062 80.609375 211.796875 90.101562 202.300781 C 93.933594 198.46875 96.851562 196.640625 102.023438 194.832031 C 105.273438 193.699219 106.367188 193.523438 110.261719 193.515625 C 115.488281 193.503906 118.921875 194.285156 123.183594 196.445312 C 130.917969 200.367188 136.210938 206.464844 138.765625 214.410156 C 143.1875 228.152344 136.25 243.964844 122.851562 250.691406 C 118.523438 252.867188 112.007812 253.878906 107.214844 253.125 Z M 111.445312 231.019531 L 117.121094 226.722656 L 123.636719 225.355469 C 127.21875 224.605469 131.648438 223.683594 133.472656 223.3125 C 135.300781 222.9375 136.691406 222.527344 136.5625 222.398438 C 136.433594 222.269531 132.433594 220.613281 127.679688 218.71875 L 119.03125 215.273438 L 112.507812 205.511719 C 108.921875 200.144531 105.988281 196.007812 105.992188 196.316406 C 106 196.628906 106.5625 201.785156 107.25 207.773438 L 108.496094 218.664062 L 105.386719 223.597656 C 100.082031 232.011719 92.726562 244.800781 92.726562 245.613281 C 92.726562 245.734375 95.660156 243.464844 99.25 240.574219 C 102.835938 237.679688 108.324219 233.378906 111.445312 231.019531 Z M 111.445312 231.019531 \"/><path transform=\"matrix(1 0 0 1 0 0)\" d=\"M 165.695312 265.664062 L 165.695312 221.421875 L 160.460938 221.421875 L 160.460938 201.675781 L 165.585938 201.675781 L 165.585938 197.144531 C 165.585938 182.847656 174.570312 174.324219 189.894531 174.324219 C 194.585938 174.324219 198.550781 175.050781 202.085938 176.320312 L 201.007812 193.53125 C 199.117188 192.769531 197.050781 192.460938 194.855469 192.460938 C 190.808594 192.460938 188.167969 194.824219 188.167969 199.195312 L 188.167969 201.675781 L 201.222656 201.675781 L 201.222656 221.421875 L 188.625 221.421875 L 188.625 265.664062 Z M 165.695312 265.664062 \"/><path transform=\"matrix(1 0 0 1 0 0)\" d=\"M 208.414062 265.664062 L 208.414062 221.421875 L 203.179688 221.421875 L 203.179688 201.675781 L 208.304688 201.675781 L 208.304688 197.144531 C 208.304688 182.847656 217.289062 174.324219 232.609375 174.324219 C 237.304688 174.324219 241.269531 175.050781 244.804688 176.320312 L 243.726562 193.53125 C 241.835938 192.769531 239.769531 192.460938 237.574219 192.460938 C 233.527344 192.460938 230.882812 194.824219 230.882812 199.195312 L 230.882812 201.675781 L 243.941406 201.675781 L 243.941406 221.421875 L 231.34375 221.421875 L 231.34375 265.664062 Z M 208.414062 265.664062 \"/><path transform=\"matrix(1 0 0 1 0 0)\" d=\"M 248.242188 265.664062 L 250.480469 177.832031 L 276.132812 177.832031 L 296.363281 216.917969 L 317.863281 177.832031 L 344.355469 177.832031 L 344.03125 265.664062 L 320.535156 265.664062 L 320.210938 217.808594 L 300.679688 257.355469 L 291.210938 257.355469 L 272.4375 219.074219 L 271.964844 265.664062 Z M 248.242188 265.664062 \"/><path transform=\"matrix(1 0 0 1 0 0)\" d=\"M 349.910156 207.882812 C 356.65625 202.363281 365.96875 199.113281 376.632812 199.113281 C 395.175781 199.113281 405.121094 207.535156 405.121094 224.984375 L 405.121094 265.949219 L 385.679688 265.949219 L 385.21875 259.082031 C 381.828125 264.664062 376.195312 268.058594 367.050781 268.058594 C 354.695312 268.058594 345.59375 259.726562 345.59375 246.671875 C 345.59375 232.429688 356.484375 224.175781 369.691406 224.175781 C 374.703125 224.175781 379.089844 224.996094 383.117188 227.113281 L 383.117188 224.929688 C 383.117188 219.800781 379.378906 216.730469 372.898438 216.730469 C 367.355469 216.730469 362.703125 218.804688 358.34375 222.523438 Z M 382.96875 240.765625 C 380.539062 239.308594 377.308594 238.464844 374.097656 238.464844 C 369.027344 238.464844 366.03125 241.246094 366.03125 245.039062 C 366.03125 249.179688 368.921875 251.550781 372.949219 251.550781 C 378.992188 251.550781 382.96875 247.121094 382.96875 241.480469 Z M 382.96875 240.765625 \"/><path transform=\"matrix(1 0 0 1 0 0)\" d=\"M 408.761719 265.921875 L 408.761719 174.746094 L 430.578125 174.746094 L 430.578125 223.816406 L 448.921875 200.289062 L 477.246094 200.289062 L 450.277344 231.230469 L 478.070312 265.921875 L 449.871094 265.921875 L 430.578125 241.0625 L 430.578125 265.921875 Z M 408.761719 265.921875 \"/><path transform=\"matrix(1 0 0 1 0 0)\" d=\"M 531.957031 240.585938 L 490.523438 240.585938 C 491.980469 246.914062 496.5625 250.746094 503.011719 250.746094 C 508.726562 250.746094 512.109375 248.15625 516.046875 243.359375 L 530.769531 254.542969 C 523.96875 263.449219 514.433594 268.070312 502.128906 268.070312 C 482.003906 268.070312 467.582031 254.015625 467.582031 233.511719 C 467.582031 213.675781 481.84375 198.871094 501.539062 198.871094 C 520.742188 198.871094 532.976562 212.457031 532.976562 231.828125 C 532.976562 234.753906 532.675781 237.667969 531.957031 240.585938 Z M 490.589844 226.046875 L 511.433594 226.046875 C 510.695312 219.960938 506.988281 216.261719 501.421875 216.261719 C 495.910156 216.261719 491.996094 220.160156 490.589844 226.046875 Z M 490.589844 226.046875 \"/><path transform=\"matrix(1 0 0 1 0 0)\" d=\"M 535.828125 265.917969 L 535.828125 200.582031 L 555.199219 200.582031 L 555.625 209.644531 C 559 203.089844 564.335938 199.59375 573.148438 199.59375 C 576.417969 199.59375 579.191406 200.089844 581.359375 200.828125 L 577.28125 220.992188 C 575.183594 220.296875 572.710938 219.886719 570.453125 219.886719 C 561.886719 219.886719 557.003906 223.984375 557.003906 232.082031 L 557.003906 265.917969 Z M 535.828125 265.917969 \"/><path transform=\"matrix(1 0 0 1 0 0)\" d=\"M 630.609375 207.574219 L 620.304688 222.253906 C 615.746094 217.851562 611.976562 215.207031 607.15625 215.207031 C 603.933594 215.207031 601.863281 216.75 601.863281 218.945312 C 601.863281 222.042969 605.035156 223.0625 612.539062 225.367188 C 625.265625 229.132812 632.449219 234.460938 632.449219 246.171875 C 632.449219 259.542969 621.332031 268.078125 604.46875 268.078125 C 589.949219 268.078125 580.050781 261.777344 575.960938 248.585938 L 592.886719 242.917969 C 595.1875 248.203125 599.53125 251.417969 604.890625 251.417969 C 608.660156 251.417969 611.164062 249.585938 611.164062 246.984375 C 611.164062 243.9375 607.3125 242.675781 599.859375 240.644531 C 587.328125 237.269531 580.488281 231.640625 580.488281 220.300781 C 580.488281 206.914062 591.394531 198.851562 606.351562 198.851562 C 615.640625 198.851562 623.710938 201.203125 630.609375 207.574219 Z M 630.609375 207.574219 \"/></svg>";
+const deck=document.getElementById('deck');
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+async function decode(h){const b=h.replace(/-/g,'+').replace(/_/g,'/');const bin=Uint8Array.from(atob(b),c=>c.charCodeAt(0));
+ const s=new Blob([bin]).stream().pipeThrough(new DecompressionStream('deflate-raw'));return JSON.parse(await new Response(s).text())}
+let P;try{const m=location.hash.match(/d=([A-Za-z0-9_-]+)/);P=await decode(m[1])}catch(e){deck.innerHTML='<div class="err"><div class="d" style="font-size:34px;color:#202833;margin-bottom:12px">Proposal not found</div>This link seems incomplete. Please use the full link from our email, or contact us at contact@permanentsummervoyages.com.</div>';return}
+const L=P.l=='fr'?'fr':'en';document.documentElement.lang=L;
+const T={en:{prop:'Company retreat proposal',for:'Handcrafted for',brief:'The brief',people:'Number of people',dest:'Location',nights:'Number of nights',dates:'Dates',acc:'Venue options',why:'Why teams love',fly:'Getting there',when:'Best time to go',stay:'Where you stay',acts:'Team building',actsSub:'Experiences we can add to your programme, booked and coordinated by our team.',prog:'A taste of your programme',day:'Day',option:'Option',accom:'Accommodation',work:'Workspace & spaces',pkg:'Package',incl:'The total estimate includes',total:'Total estimate',pp:'per person',more:'See all photos',rooms:'rooms',beds:'beds',meetRooms:'meeting rooms',upTo:'Meeting space for up to',ppl:'people',compare:'Your options side by side',how:'How it works',why2:'Why OffMakers',thanks:'Thank you',ps:'Questions, changes, another date? We will adapt every detail of this proposal.',cta:'Talk to a planner',pdf:'Download PDF',note:'Estimate based on current availability. Final price confirmed at booking.',
+ steps:[['Discovery call','We listened to your team, goals and budget.'],['Your proposals','Hand-picked options with one all-in price each.'],['Choose & secure','The first payment secures destination, venue, meals, meeting room and flights.'],['Finalise','We add activities, special dinners and transfers, then run the retreat with you.']],
+ pillars:[['One price','Rooms, meals, meeting space, flights and planning in a single quote.'],['One expert','A dedicated planner handles venues, suppliers and payments.'],['Flights included','Group fares and ticketing managed by our team.'],['Hand-picked venues','Places we know, chosen for work and connection.']],
+ wsTxt:'A private room set up for your sessions, with Wi-Fi, screen or projector, and coffee breaks served on site. Extra equipment (flipcharts, sound, AV) on request.',
+ actTitle:'Team-building ideas in'},
+ fr:{prop:'Proposition de séminaire',for:'Préparée pour',brief:'Le brief',people:'Nombre de personnes',dest:'Destination',nights:'Nombre de nuits',dates:'Dates',acc:'Options de lieux',why:'Pourquoi les équipes adorent',fly:'Accès',when:'Meilleure période',stay:'Hébergement',acts:'Team building',actsSub:'Des expériences à ajouter à votre programme, réservées et coordonnées par notre équipe.',prog:'Un aperçu de votre programme',day:'Jour',option:'Option',accom:'Hébergement',work:'Espaces de travail',pkg:'Forfait',incl:'L\'estimation comprend',total:'Estimation totale',pp:'par personne',more:'Voir toutes les photos',rooms:'chambres',beds:'lits',meetRooms:'salles de réunion',upTo:'Espace de réunion jusqu\'à',ppl:'personnes',compare:'Vos options côte à côte',how:'Comment ça marche',why2:'Pourquoi OffMakers',thanks:'Merci',ps:'Des questions, une autre date, des ajustements ? Nous adaptons chaque détail de cette proposition.',cta:'Parler à notre expert',pdf:'Télécharger le PDF',note:'Estimation selon les disponibilités actuelles. Prix final confirmé à la réservation.',
+ steps:[['Appel découverte','Nous avons écouté votre équipe, vos objectifs et votre budget.'],['Vos propositions','Des options sélectionnées, avec un prix tout compris chacune.'],['Choisir et réserver','Le premier paiement sécurise destination, lieu, repas, salle et vols.'],['Finaliser','Nous ajoutons activités, dîners spéciaux et transferts, puis organisons le séjour avec vous.']],
+ pillars:[['Un seul prix','Chambres, repas, salle, vols et organisation dans un seul devis.'],['Un seul expert','Un organisateur dédié gère lieux, prestataires et paiements.'],['Vols inclus','Tarifs groupes et émission des billets par notre équipe.'],['Lieux sélectionnés','Des endroits que nous connaissons, choisis pour travailler et se retrouver.']],
+ wsTxt:'Une salle privée installée pour vos sessions, avec Wi-Fi, écran ou projecteur et pauses café servies sur place. Matériel supplémentaire (paperboards, son, vidéo) sur demande.',
+ actTitle:'Idées de team building à'}}[L];
+const t=o=>o?(o[L]||o.en||''):'';
+document.getElementById('tbPdf').textContent=T.pdf;const tbc=document.getElementById('tbCall');tbc.textContent=T.cta;tbc.href=L=='fr'?'../reserver-un-appel/':'../book-a-call/';
+const RT=window.RETREATS||[];
+const loadG=async s=>{if(!s)return null;const r=RT.find(r=>r.s==s);if(r)return r;try{const x=await fetch('../assets/dest/'+encodeURIComponent(s)+'.json');if(!x.ok)return null;const g=await x.json();const im=g.img||[];g.img=im.length?[...im,...im,...im].slice(0,Math.max(3,im.length)):[];return g}catch(e){return null}};
+const DS=await Promise.all((P.ds&&P.ds.length?P.ds:(P.d||P.dn?[{d:P.d,dn:P.dn}]:[])).map(async x=>{const R=await loadG(x.d);return{...x,R,name:x.dn||(R?t(R.n):'')}}));
+const MULTI=DS.length>1;let R=DS[0]&&DS[0].R||null;
+let SEC=1;const sec=()=>String(++SEC).padStart(2,'0');
+const img=k=>/^https?:/.test(k||'')?k:'../img/'+k+'.jpg';
+const loc=L=='fr'?'fr-FR':'en-GB',fd=d=>new Date(d+'T12:00').toLocaleDateString(loc,{day:'numeric',month:'long',year:'numeric'});
+const dates=P.a&&P.b?`${new Date(P.a+'T12:00').toLocaleDateString(loc,{day:'numeric',month:'long'})} – ${fd(P.b)}`:'';
+const nights=P.a&&P.b?Math.round((new Date(P.b)-new Date(P.a))/864e5):'';
+const joinL=a=>a.length<2?(a[0]||''):a.slice(0,-1).join(', ')+(L=='fr'?' et ':' & ')+a[a.length-1];
+const destName=MULTI?joinL(DS.map(x=>x.name).filter(Boolean)):(DS[0]?(DS[0].dn||(R?t(R.n)+', '+t(R.c):'')):'');
+const optNo=i=>i+1;
+const eur=v=>'€'+Math.round(v).toLocaleString('en-GB');
+const vph=(o,i)=>o.v&&o.v.length?MEDIA+o.s+'/'+String(o.v[Math.min(i,o.v.length-1)]).padStart(2,'0')+'.webp':'';
+const heroImg=R?img(R.img[0]):vph(P.o[0],0);
+const foot=n=>`<div class="foot"><div class="logo">${OMW}</div><span>${esc(P.c)} · ${esc(dates)}</span><span>${n}</span></div>`;
+let S=[],n=0;const add=h=>{n++;S.push(`<section class="slide">${h}</section>`)};
+/* 1 cover */
+add(`<div class="ph" style="inset:0"><img src="${heroImg}" alt=""></div><div style="inset:0;background:linear-gradient(90deg,rgba(32,40,51,.92) 0%,rgba(32,40,51,.78) 38%,rgba(32,40,51,.05) 70%)"></div>
+<div class="logo w big" style="left:4cqw;top:4cqw">${OMW}</div>
+<div style="left:4cqw;top:15cqw;width:46cqw;color:#fff"><div class="eb" style="color:var(--sun)">${esc(T.prop)}</div><div class="d" style="font-size:6.6cqw;margin-top:1.6cqw">${esc(destName||T.prop)}</div>
+<div style="margin-top:4cqw" class="eb">${esc(T.for)}</div><div class="d" style="font-size:3.6cqw;margin-top:.8cqw">${esc(P.c)}</div>
+<div style="margin-top:2.6cqw;font-size:1.4cqw;opacity:.9">${esc(dates)} · ${esc(P.x)} ${esc(T.ppl)}</div></div>
+<div style="left:4cqw;bottom:3.4cqw;color:rgba(255,255,255,.75);font-size:1cqw;letter-spacing:.2em">OFFMAKERS.COM</div>`);
+/* 2 brief */
+const cells=[[T.people,P.x],[T.dest,destName||'—'],[T.nights,nights],[T.dates,dates],[T.acc,P.o.map(o=>o.h||o.t).join(' · ')]];
+add(`<div style="left:4cqw;top:4.5cqw"><div class="eb" style="color:var(--acc)">01</div><div class="d" style="font-size:5cqw;color:var(--deep);margin-top:.6cqw">${esc(T.brief)}</div>
+<p class="p" style="width:30cqw;margin-top:2.4cqw;color:#4a4440">${esc(P.i)}</p></div>
+<div style="left:40cqw;top:4.5cqw;right:4cqw;display:grid;grid-template-columns:1fr 1fr;gap:1.2cqw">${cells.map(([k,v],i)=>`<div style="background:${i==0?'var(--deep)':'var(--sand)'};color:${i==0?'#fff':'var(--deep)'};padding:2cqw 2.2cqw;${i==4?'grid-column:1/-1':''}"><div class="eb" style="opacity:.75;font-size:.9cqw">${esc(k)}</div><div class="d" style="font-size:${String(v).length>40?'1.9cqw':String(v).length>18?'2.5cqw':'3.6cqw'};margin-top:1cqw">${esc(v)}</div></div>`).join('')}</div>${foot(n+1)}`);
+/* destination blocks */
+function destBlock(R,prog,label,Xin,dname){
+if(R){
+add(`<div class="ph" style="left:0;top:0;width:58cqw;bottom:0"><img src="${img(R.img[0])}" alt=""></div>
+<div style="left:62cqw;top:5cqw;right:4cqw"><div class="eb" style="color:var(--acc)">${sec()} · ${esc(label?label+' · ':'')}${esc(t(R.c))}</div><div class="d" style="font-size:5.4cqw;color:var(--deep);margin-top:1cqw">${esc(t(R.n))}</div>
+<div class="d" style="font-style:italic;font-weight:400;font-size:2cqw;color:var(--teal);margin-top:1.6cqw">${esc(t(R.t))}</div>
+<p class="p" style="margin-top:2cqw;color:#4a4440">${esc(t(R.d))}</p>
+<div style="margin-top:2cqw">${(t(R.vibe)||[]).map(v=>`<span class="chip" style="background:var(--sand);color:var(--deep);margin:0 .5cqw .5cqw 0">${esc(v)}</span>`).join('')}</div></div>${foot(n+1)}`);
+/* 4 why */
+const p2=[img(R.img[1]),...P.o.filter(o=>!MULTI||o.d==R.s).map(o=>vph(o,0)).filter(Boolean),img(R.img[2]||R.img[0])].slice(0,3);
+add(`<div style="left:4cqw;top:4.5cqw;width:40cqw"><div class="eb" style="color:var(--acc)">${sec()}</div><div class="d" style="font-size:4.2cqw;color:var(--deep);margin-top:.6cqw">${esc(T.why)} ${esc(t(R.n))}</div>
+<div style="margin-top:2.6cqw;display:grid;gap:1.6cqw">${[[T.fly,t(R.fly)],[T.when,t(R.when)],[T.stay,t(R.stay)]].map(([k,v])=>`<div style="border-left:.35cqw solid var(--sun);padding-left:1.4cqw"><div class="eb" style="color:var(--teal);font-size:.9cqw">${esc(k)}</div><div class="p" style="margin-top:.3cqw">${esc(v)}</div></div>`).join('')}</div></div>
+<div style="left:48cqw;top:4.5cqw;right:4cqw;bottom:8cqw;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:1cqw">${p2.map((u,i)=>`<div class="ph" style="${i==0?'grid-row:1/3':''}"><img src="${u}" alt=""></div>`).join('')}</div>${foot(n+1)}`);
+}
+/* activities: real local activities first, then guide activities for this exact destination, then only location-neutral ideas */
+const AL=(window.ACTLIB||[]);const X=(Xin||[]).slice(0,6);
+let lib=R?AL.filter(a=>(a.where||[]).includes(R.s)):[];
+if(X.length<6&&X.length+lib.length<6&&(R||X.length))lib=lib.concat(AL.filter(a=>!lib.includes(a)&&['food','crea','well'].includes(a.cat)&&!(a.where||[]).length));
+const cards=X.map(a=>({txt:1,e:a.e||'✨',n:a.n,m:[a.cp?(/^\s*\d+\s*([–-]\s*\d+)?\s*\+?\s*$/.test(a.cp)?a.cp.trim()+' '+T.ppl:a.cp):'',a.du].filter(Boolean).join(' · '),d:a.d})).concat(lib.map(a=>({img:img(a.img),n:t(a.n),m:`${a.size} ${T.ppl} · ${t(a.dur)}`,d:t(a.d)}))).slice(0,6);
+const place=R?t(R.n):(dname||'');
+if(cards.length){const rows=cards.length>3?2:1;add(`<div style="left:4cqw;top:4.5cqw;right:4cqw;display:flex;justify-content:space-between;align-items:flex-end"><div><div class="eb" style="color:var(--acc)">${sec()} · ${esc(T.acts)}</div><div class="d" style="font-size:4.2cqw;color:var(--deep);margin-top:.6cqw">${esc(place?T.actTitle+' '+place:T.acts)}</div></div><p class="p" style="width:34cqw;color:var(--muted);text-align:right">${esc(T.actsSub)}</p></div>
+<div style="left:4cqw;right:4cqw;top:16cqw;bottom:8.5cqw;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(${rows},minmax(0,1fr));gap:1.4cqw">${cards.map((a,i)=>a.txt?`<div style="min-height:0;overflow:hidden;display:flex;flex-direction:column;background:${['#F4EEE1','#e7f1ee','#fbf1d6'][i%3]};padding:1.8cqw 2cqw"><div style="font-size:2.6cqw;line-height:1">${a.e}</div><div class="d" style="font-size:1.75cqw;color:var(--deep);margin-top:1.2cqw;line-height:1.15">${esc(a.n)}</div>${a.m?`<div style="font-size:1cqw;color:var(--teal);margin-top:.6cqw;letter-spacing:.04em">${esc(a.m)}</div>`:''}${a.d?`<div style="font-size:1.08cqw;line-height:1.5;color:#4a4440;margin-top:.8cqw;overflow:hidden">${esc(a.d)}</div>`:''}</div>`
+:`<div style="min-height:0;overflow:hidden;display:flex;flex-direction:column;background:#fff;box-shadow:0 .4cqw 1.6cqw rgba(32,40,51,.08)"><div class="ph" style="position:relative;flex:1 1 0;min-height:0"><img src="${a.img}" alt=""></div><div style="flex:none;padding:1cqw 1.3cqw"><div style="font-weight:500;font-size:1.3cqw;color:var(--deep)">${esc(a.n)}</div><div style="font-size:1cqw;color:var(--muted);margin-top:.3cqw">${esc(a.m)}</div></div></div>`).join('')}</div>${foot(n+1)}`)}
+/* 6 programme */
+if(prog&&R&&R.prog){const pr=t(R.prog)||[];add(`<div class="ph" style="right:0;top:0;width:38cqw;bottom:0"><img src="${img(R.img[1])}" alt=""></div><div style="right:0;top:0;width:38cqw;bottom:0;background:linear-gradient(0deg,rgba(32,40,51,.55),rgba(32,40,51,0) 50%)"></div>
+<div style="left:4cqw;top:4.5cqw;width:52cqw"><div class="eb" style="color:var(--acc)">${sec()}</div><div class="d" style="font-size:4.2cqw;color:var(--deep);margin-top:.6cqw">${esc(T.prog)}</div>
+<div style="margin-top:3cqw">${pr.map((d,i)=>`<div style="display:flex;gap:2cqw;align-items:flex-start;margin-bottom:2.2cqw"><div style="flex:none;width:6cqw;height:6cqw;border-radius:50%;background:${i==1?'var(--sun)':'var(--deep)'};color:${i==1?'var(--deep)':'#fff'};display:flex;flex-direction:column;align-items:center;justify-content:center"><span style="font-size:.8cqw;letter-spacing:.15em">${esc(T.day.toUpperCase())}</span><span class="d" style="font-size:2.4cqw">${i+1}</span></div><div class="p" style="padding-top:1.4cqw;font-size:1.45cqw">${esc(d)}</div></div>`).join('')}</div>
+<div class="ul sun" style="margin-top:1cqw;columns:2;column-gap:2cqw">${(t(R.acts)||[]).map(a=>`<li>${esc(a)}</li>`).join('')}</div></div>${foot(n+1)}`)}
+}
+/* per option */
+function optBlock(o,i){const name=o.h||o.t;
+add(`<div class="ph" style="left:0;top:0;width:56cqw;bottom:0"><img src="${vph(o,0)}" alt=""></div>
+<div style="left:0;top:0;padding:1cqw 1.6cqw;background:var(--sun);color:var(--deep)" class="eb">${esc(T.option)} ${optNo(i)}</div>
+<div style="left:60cqw;top:5cqw;right:4cqw"><div class="eb" style="color:var(--acc)">${esc(T.accom)}</div><div class="d" style="font-size:3.4cqw;color:var(--deep);margin-top:1cqw">${esc(name)}</div>
+<div style="font-size:1.25cqw;color:var(--muted);margin-top:1cqw">${esc(o.loc)}</div>
+<ul class="ul" style="margin-top:2cqw">${[o.r?`${o.r} ${T.rooms}${o.bd?` · ${o.bd} ${T.beds}`:''}`:'',o.mc?`${T.upTo} ${o.mc} ${T.ppl}`:'',o.m?`${o.m} ${T.meetRooms}`:'',o.st,o.ty].filter(Boolean).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:1cqw;margin-top:2.2cqw;height:14cqw">${[1,2].map(k=>`<div class="ph"><img src="${vph(o,k)}" alt=""></div>`).join('')}</div>
+${o.u?`<div style="margin-top:1.6cqw"><a class="lnk" href="${esc(o.u)}" target="_blank" rel="noopener">${esc(T.more)} »</a></div>`:''}</div>${foot(n+1)}`);
+const g=[3,4,5,6,7].map(k=>vph(o,k));
+add(`<div style="left:4cqw;top:4.5cqw;width:30cqw"><div class="eb" style="color:var(--acc)">${esc(T.option)} ${optNo(i)}</div><div class="d" style="font-size:3.6cqw;color:var(--deep);margin-top:.6cqw">${esc(T.work)}</div>
+<p class="p" style="margin-top:2cqw;color:#4a4440">${esc(T.wsTxt)}</p>${o.mc?`<div style="margin-top:2.4cqw;background:var(--deep);color:#fff;padding:1.8cqw 2cqw"><div class="eb" style="color:var(--sun);font-size:.9cqw">${esc(T.upTo)}</div><div class="d" style="font-size:4cqw;margin-top:.6cqw">${o.mc} <span style="font-size:1.8cqw">${esc(T.ppl)}</span></div></div>`:''}</div>
+<div style="left:38cqw;top:4.5cqw;right:4cqw;bottom:8cqw;display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:1fr 1fr;gap:1cqw">${g.map((u,j)=>`<div class="ph" style="${j==0?'grid-row:1/3':''}"><img src="${u}" alt=""></div>`).join('')}</div>${foot(n+1)}`);
+add(`<div style="left:0;top:0;bottom:0;width:36cqw;background:var(--deep)"></div><div class="ph" style="left:4cqw;top:5cqw;width:28cqw;height:22cqw"><img src="${vph(o,8)}" alt=""></div>
+<div style="left:4cqw;top:30cqw;width:28cqw;color:#fff"><div class="eb" style="color:var(--sun)">${esc(T.option)} ${optNo(i)} · ${esc(T.pkg)}</div><div class="d" style="font-size:2.6cqw;margin-top:1cqw">${esc(name)}</div></div>
+<div style="left:40cqw;top:5cqw;right:4cqw"><div class="eb" style="color:var(--acc)">${esc(T.incl)}</div><ul class="ul" style="margin-top:1.6cqw">${(o.in||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
+<div style="left:40cqw;right:4cqw;bottom:8cqw;background:var(--sand);padding:2.2cqw 2.6cqw;display:flex;justify-content:space-between;align-items:flex-end"><div><div class="eb" style="color:var(--muted);font-size:.9cqw">${esc(T.total)}</div><div class="price" style="margin-top:.8cqw">${eur(o.T)}</div></div><div style="text-align:right"><div class="d" style="font-size:2.6cqw;color:var(--teal)">${eur(o.P)}</div><div style="font-size:1.1cqw;color:var(--muted)">${esc(T.pp)}</div></div></div>${foot(n+1)}`)}
+/* flow: one destination = story then options; several = each destination followed by its options */
+if(!MULTI){destBlock(R,true,'',DS[0]&&DS[0].x,DS[0]&&DS[0].name);P.o.forEach((o,i)=>optBlock(o,i))}
+else{const done=new Set();DS.forEach((x,j)=>{if(x.R||(x.x||[]).length)destBlock(x.R,false,'Destination '+(j+1),x.x,x.name);P.o.forEach((o,i)=>{if(!done.has(i)&&(o.d||'')==(x.d||'')&&(o.dn||'')==(x.dn||'')){done.add(i);optBlock(o,i)}})});P.o.forEach((o,i)=>{if(!done.has(i))optBlock(o,i)})}
+/* compare */
+if(P.o.length>1){add(`<div style="left:4cqw;top:4.5cqw"><div class="eb" style="color:var(--acc)">${esc(T.acc)}</div><div class="d" style="font-size:4.2cqw;color:var(--deep);margin-top:.6cqw">${esc(T.compare)}</div></div>
+<div style="left:4cqw;right:4cqw;top:15cqw;bottom:9cqw;display:grid;grid-template-columns:repeat(${P.o.length},1fr);gap:2cqw">${P.o.map((o,i)=>`<div style="display:flex;flex-direction:column;background:#fff;box-shadow:0 .4cqw 1.6cqw rgba(32,40,51,.08)"><div class="ph" style="height:15cqw;position:relative"><img src="${vph(o,0)}" alt=""><span class="eb" style="position:absolute;left:0;top:0;background:var(--sun);color:var(--deep);padding:.7cqw 1.2cqw">${esc(T.option)} ${optNo(i)}</span></div>
+<div style="padding:1.6cqw 1.8cqw;display:flex;flex-direction:column;flex:1"><div class="d" style="font-size:1.9cqw;color:var(--deep)">${esc(o.h||o.t)}</div><div style="font-size:1.05cqw;color:var(--muted);margin-top:.5cqw">${esc(o.loc)}</div>
+<div style="margin-top:auto"><div class="d" style="font-size:3cqw;color:var(--deep)">${eur(o.T)}</div><div style="font-size:1.1cqw;color:var(--teal)">${eur(o.P)} ${esc(T.pp)}</div>${o.u?`<div style="margin-top:.8cqw"><a class="lnk" style="font-size:1.05cqw" href="${esc(o.u)}" target="_blank" rel="noopener">${esc(T.more)} »</a></div>`:''}</div></div></div>`).join('')}</div>
+<div style="left:4cqw;bottom:6cqw;font-size:1cqw;color:var(--muted);font-style:italic">${esc(P.n||T.note)}</div>${foot(n+1)}`)}
+/* how it works */
+add(`<div style="left:4cqw;top:4.5cqw"><div class="eb" style="color:var(--acc)">${esc(T.why2)}</div><div class="d" style="font-size:4.2cqw;color:var(--deep);margin-top:.6cqw">${esc(T.how)}</div></div>
+<div style="left:4cqw;right:4cqw;top:15cqw;height:20cqw;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2cqw">${T.steps.map(([a,b],i)=>`<div style="background:${['#F3C6A9','#B9D8EF','#E0D9EC','#F4EEE1'][i]};padding:1.8cqw"><div class="d" style="font-size:3.4cqw;color:var(--deep)">0${i+1}</div><div style="font-weight:500;font-size:1.45cqw;color:var(--deep);margin-top:.8cqw">${esc(a)}</div><div style="font-size:1.12cqw;line-height:1.5;margin-top:.6cqw;color:#4a4440">${esc(b)}</div></div>`).join('')}</div>
+<div style="left:4cqw;right:4cqw;top:38.5cqw;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2cqw">${T.pillars.map(([a,b])=>`<div style="border-top:.3cqw solid var(--sun);padding-top:1.2cqw"><div class="d" style="font-size:1.8cqw;color:var(--deep)">${esc(a)}</div><div style="font-size:1.1cqw;line-height:1.5;margin-top:.5cqw;color:#4a4440">${esc(b)}</div></div>`).join('')}</div>${foot(n+1)}`);
+/* thanks */
+const sn=P.s||{};
+add(`<div class="ph" style="left:52cqw;top:0;right:0;bottom:0"><img src="${vph(P.o[0],9)||(R?img(R.img[1]):'')}" alt=""></div><div style="left:0;top:0;bottom:0;width:52cqw;background:var(--deep)"></div>
+<div class="logo w big" style="left:4cqw;top:4cqw">${OMW}</div>
+<div style="left:4cqw;top:16cqw;width:42cqw;color:#fff"><div class="d" style="font-size:7cqw">${esc(T.thanks)}</div><p class="p" style="margin-top:2cqw;opacity:.85">${esc(T.ps)}</p>
+<div style="margin-top:3cqw;font-size:1.35cqw;line-height:1.7">${[sn.n,sn.t,sn.e||'contact@permanentsummervoyages.com',sn.p||'+351 924 477 353'].filter(Boolean).map(esc).join('<br>')}</div>
+<a href="${L=='fr'?'../reserver-un-appel/':'../book-a-call/'}" style="display:inline-block;margin-top:2.6cqw;background:var(--sun);color:var(--deep);padding:1.1cqw 2.4cqw;border-radius:99px;font-weight:500;font-size:1.3cqw;text-decoration:none">${esc(T.cta)}</a></div>
+<div style="left:4cqw;bottom:3.4cqw;color:rgba(255,255,255,.6);font-size:1cqw;letter-spacing:.2em">OFFMAKERS.COM</div>`);
+deck.innerHTML=S.join('');document.getElementById('tb').style.display='flex';
+document.title=(L=='fr'?'Proposition – ':'Proposal – ')+P.c+' | OffMakers';
+})();
+</script>
+<script>(function(){try{var t=new URLSearchParams(location.search).get('o');if(t&&/^[a-f0-9]{32}$/.test(t)&&!sessionStorage.getItem('v_'+t)){sessionStorage.setItem('v_'+t,'1');fetch('https://sjdrvboqweyxuujumbkc.supabase.co/rest/v1/rpc/track_view',{method:'POST',headers:{'apikey':'sb_publishable_hFc3X1cHLB9dE-pFEL7zMw_bjQ86I6D','Content-Type':'application/json'},body:JSON.stringify({p_token:t}),keepalive:true}).catch(function(){})}}catch(e){}})();</script>
+<style>
+.accbox{position:fixed;inset:0;background:rgba(32,40,51,.55);z-index:20;display:none;align-items:center;justify-content:center;padding:16px}.accbox.on{display:flex}
+.acc{background:#FEFAF1;border-radius:18px;max-width:560px;width:100%;max-height:92vh;overflow:auto;padding:28px 30px;font-family:var(--body)}
+.acc h3{font-family:var(--disp);font-weight:500;font-size:28px;color:var(--deep);margin-bottom:6px}.acc p{color:var(--muted);font-size:14.5px;line-height:1.55;margin-bottom:14px}
+.acc label{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:10px 0 4px}
+.acc input,.acc select,.acc textarea{width:100%;font:400 15px var(--body);padding:10px 12px;border:1px solid #d8d1c4;border-radius:10px;background:#fff}
+.acc .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}.acc .bt{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.acc button{font:500 15px var(--body);border:0;border-radius:99px;padding:12px 22px;cursor:pointer;background:var(--sun);color:var(--deep)}.acc button.g{background:transparent;color:var(--muted)}
+.acc .ok{background:#e3f4e6;border-radius:12px;padding:14px;color:#1d5a2e}
+@media print{.accbox{display:none!important}}
+</style>
+<div class="accbox" id="accBox"><div class="acc" id="acc"></div></div>
+<script>(async function(){try{
+var t=new URLSearchParams(location.search).get('o');if(!t||!/^[a-f0-9]{32}$/.test(t))return;
+var m=location.hash.match(/d=([A-Za-z0-9_-]+)/);if(!m)return;
+var b=m[1].replace(/-/g,'+').replace(/_/g,'/');var bin=Uint8Array.from(atob(b),function(c){return c.charCodeAt(0)});
+var P=JSON.parse(await new Response(new Blob([bin]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).text());
+var fr=P.l=='fr',O=(P.o||[]);if(!O.length)return;
+var X=fr?{btn:'Accepter cette proposition',h:'Choisissez votre option',p:'Indiquez l\'option retenue et les informations de facturation. Nous vous enverrons ensuite le contrat à signer en ligne. Rien n\'est facturé à cette étape.',opt:'Option',co:'Raison sociale',vat:'N° TVA / NIF',ad:'Adresse de facturation',cty:'Pays',em:'Email de facturation',sg:'Signataire du contrat (nom)',ti:'Fonction',go:'Confirmer mon choix',cx:'Annuler',ok:'Merci ! Votre choix est enregistré. Votre conseiller vous envoie le contrat très vite.',er:'Une erreur est survenue. Merci de réessayer ou de contacter votre conseiller.',req:'Merci de remplir la raison sociale, l\'email et le signataire.'}:{btn:'Accept this proposal',h:'Choose your option',p:'Tell us which option you prefer and your billing details. We will then send you the contract to sign online. Nothing is charged at this step.',opt:'Option',co:'Company legal name',vat:'VAT / tax number',ad:'Billing address',cty:'Country',em:'Billing email',sg:'Contract signatory (name)',ti:'Job title',go:'Confirm my choice',cx:'Cancel',ok:'Thank you! Your choice is saved. Your advisor will send you the contract shortly.',er:'Something went wrong. Please try again or contact your advisor.',req:'Please fill in the company name, email and signatory.'};
+var e=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+var tb=document.getElementById('tb');var bt=document.createElement('button');bt.textContent=X.btn;bt.style.background='#fff';tb.insertBefore(bt,tb.firstChild);
+var box=document.getElementById('accBox'),a=document.getElementById('acc');
+bt.onclick=function(){a.innerHTML='<h3>'+X.h+'</h3><p>'+X.p+'</p><label>'+X.opt+'</label><select id="aO">'+O.map(function(o,i){return '<option value="'+i+'">'+X.opt+' '+(i+1)+(o.h||o.t?' · '+e(o.h||o.t):'')+'</option>'}).join('')+'</select><label>'+X.co+'</label><input id="aC"><div class="row"><div><label>'+X.vat+'</label><input id="aV"></div><div><label>'+X.cty+'</label><input id="aY"></div></div><label>'+X.ad+'</label><textarea id="aA" rows="2"></textarea><label>'+X.em+'</label><input id="aE" type="email"><div class="row"><div><label>'+X.sg+'</label><input id="aS"></div><div><label>'+X.ti+'</label><input id="aT"></div></div><div id="aM"></div><div class="bt"><button id="aGo">'+X.go+'</button><button class="g" id="aCx">'+X.cx+'</button></div>';
+box.classList.add('on');document.getElementById('aCx').onclick=function(){box.classList.remove('on')};
+document.getElementById('aGo').onclick=async function(){var v=function(id){return document.getElementById(id).value.trim()};
+if(!v('aC')||!v('aE')||!v('aS')){document.getElementById('aM').innerHTML='<p style="color:#b4462e">'+X.req+'</p>';return}
+var i=+v('aO'),o=O[i];this.disabled=true;
+var r=await fetch('https://sjdrvboqweyxuujumbkc.supabase.co/rest/v1/rpc/accept_offer',{method:'POST',headers:{'apikey':'sb_publishable_hFc3X1cHLB9dE-pFEL7zMw_bjQ86I6D','Content-Type':'application/json'},body:JSON.stringify({p_token:t,p_option:i,p_title:(o.h||o.t||(X.opt+' '+(i+1))),p_billing:{legal_name:v('aC'),vat:v('aV'),country:v('aY'),address:v('aA'),email:v('aE'),signatory:v('aS'),title:v('aT')}})});
+a.innerHTML=r.ok?'<h3>✓</h3><div class="ok">'+X.ok+'</div><div class="bt"><button class="g" onclick="document.getElementById(\'accBox\').classList.remove(\'on\')">OK</button></div>':'<div class="ok" style="background:#fbe3dc;color:#8a2f1a">'+X.er+'</div>';if(r.ok)bt.remove()}};
+}catch(x){}})();</script>
+</body>
+</html>

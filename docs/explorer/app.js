@@ -409,7 +409,8 @@ async function openAct(k) {
 }
 
 /* ================= PROJECTS (shortlists per client request) ================= */
-const PROP_URL = 'https://permanentsummervoyages.com/proposal/';
+const PROP_URLS = { psv: 'https://permanentsummervoyages.com/proposal/', om: 'https://permanentsummervoyages.com/proposal-om/' };
+let PROP_URL = PROP_URLS.psv;
 const MAXO = 6;
 const BLOCKED = /surf.?office|fabor|muchada|clenaghan|straton|giselle\.?alonso|einstein|alvaro\.?perez|markovic|ricardo\.?marques|svacov|uhelova|danielle\.?ventura/i;
 const emailsOf = s => String(s || '').split(/[;,\s]+/).map(x => x.trim()).filter(x => /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(x) && !BLOCKED.test(x));
@@ -1141,7 +1142,7 @@ const PSV_SITE = 'https://permanentsummervoyages.com/';
 const isPl = () => ['admin', 'planner'].includes(S.me.role);
 const isAdm = () => S.me.role === 'admin';
 const SET = { commission_rate: .3, margin_floor: 15, company: {} };
-async function loadSettings() { const { data } = await sb.from('app_settings').select('key,value'); (data || []).forEach(r => SET[r.key] = r.value); SET.commission_rate = +SET.commission_rate || .3; SET.margin_floor = +SET.margin_floor || 15; }
+async function loadSettings() { const { data } = await sb.from('app_settings').select('key,value'); (data || []).forEach(r => SET[r.key] = r.value); SET.commission_rate = +SET.commission_rate || .3; SET.margin_floor = +SET.margin_floor || 15; PROP_URL = PROP_URLS[SET.offer_brand === 'om' ? 'om' : 'psv']; }
 const dIso = d => { if (!d) return ''; const x = new Date(d); return `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, '0')}-${String(x.getDate()).padStart(2, '0')}`; };
 const addDays = (d, n) => { const x = new Date(d); x.setDate(x.getDate() + n); return x; };
 const bizDays = n => { const x = new Date(); x.setHours(10, 0, 0, 0); while (n > 0) { x.setDate(x.getDate() + 1); if (x.getDay() % 6) n--; } return x.toISOString(); };
@@ -1821,6 +1822,7 @@ async function adminExtras(root) {
   ${rows.filter(r => r.status === 'pending').length ? `<div class="note">${rows.filter(r => r.status === 'pending').length} won deals with commission pending client payment: ${money(rows.filter(r => r.status === 'pending').reduce((s, r) => s + r.com, 0))}.</div>` : ''}
   <h3>Hotel edits suggested by the team (${(sug || []).length})</h3>${(sug || []).map(s => `<div class="card pad"><b>${esc(s.hotel_k)}</b> <small class="sub">by ${esc(nameOf(s.owner))} · ${ago(s.created_at)}</small><div class="sub">${Object.entries(s.changes || {}).map(([k, v]) => `<b>${esc(k)}</b>: ${esc(v)}`).join('<br>')}${s.note ? '<br><i>' + esc(s.note) + '</i>' : ''}</div><div class="btnrow"><button class="btn sea small" data-sok="${s.id}">Apply</button><button class="btn alt small" data-sno="${s.id}">Reject</button><button class="btn alt small" data-sopen="${esc(s.hotel_k)}">Open card</button></div></div>`).join('') || '<div class="note">No open suggestions.</div>'}
   <h3>Settings</h3><div class="form">
+  <label>Client offer design<select id="stBrand"><option value="psv" ${SET.offer_brand !== 'om' ? 'selected' : ''}>Permanent Summer Voyages</option><option value="om" ${SET.offer_brand === 'om' ? 'selected' : ''}>OffMakers</option></select></label>
   <label>Commission rate %<input id="stCom" type="number" value="${Math.round(SET.commission_rate * 100)}"></label><label>Margin floor %<input id="stFl" type="number" value="${SET.margin_floor}"></label>
   ${[['legal_name', 'Legal name'], ['trade_name', 'Trade name'], ['address', 'Registered address'], ['nif', 'NIF'], ['rnavt', 'RNAVT number'], ['iban', 'IBAN'], ['bic', 'BIC'], ['email', 'Contact email'], ['phone', 'Phone']].map(([k, l]) => `<label>${l}<input data-co="${k}" value="${esc(C[k] || '')}"></label>`).join('')}
   <label class="full">Contract template (English, HTML with {{placeholders}})<textarea id="stCtEn" rows="6" style="font-family:monospace;font-size:11.5px">${esc(SET.contract_en || CONTRACT_TPL.en)}</textarea></label>
@@ -1830,7 +1832,7 @@ async function adminExtras(root) {
   $$('[data-sok]', root).forEach(x => x.onclick = async () => { const s = sug.find(y => y.id == x.dataset.sok); const h = await getHotel(s.hotel_k); if (!h) return; const data = { ...h, ...s.changes, vfd: dIso(new Date()) }; delete data.k; const { error } = await sb.from('hotels').update({ data }).eq('k', s.hotel_k); if (error) return toast(errMsg(error)); await sb.from('hotel_suggestions').update({ status: 'applied', decided_by: S.me.id, decided_at: new Date().toISOString() }).eq('id', s.id); delete cache.h[s.hotel_k]; toast('Applied'); viewAdmin(); });
   $$('[data-sno]', root).forEach(x => x.onclick = async () => { await sb.from('hotel_suggestions').update({ status: 'rejected', decided_by: S.me.id, decided_at: new Date().toISOString() }).eq('id', x.dataset.sno); viewAdmin(); });
   $$('[data-sopen]', root).forEach(x => x.onclick = () => openHotel(x.dataset.sopen));
-  $('#stSave', root).onclick = async () => { const co = { ...C }; $$('[data-co]', root).forEach(el => co[el.dataset.co] = el.value.trim()); const up = [{ key: 'commission_rate', value: (+$('#stCom').value || 30) / 100 }, { key: 'margin_floor', value: +$('#stFl').value || 15 }, { key: 'company', value: co }, { key: 'contract_en', value: $('#stCtEn').value }, { key: 'contract_fr', value: $('#stCtFr').value }]; const { error } = await sb.from('app_settings').upsert(up.map(u => ({ ...u, updated_at: new Date().toISOString() }))); if (error) return toast(errMsg(error)); await loadSettings(); toast('Settings saved'); };
+  $('#stSave', root).onclick = async () => { const co = { ...C }; $$('[data-co]', root).forEach(el => co[el.dataset.co] = el.value.trim()); const up = [{ key: 'commission_rate', value: (+$('#stCom').value || 30) / 100 }, { key: 'margin_floor', value: +$('#stFl').value || 15 }, { key: 'company', value: co }, { key: 'contract_en', value: $('#stCtEn').value }, { key: 'contract_fr', value: $('#stCtFr').value }, { key: 'offer_brand', value: $('#stBrand').value }]; const { error } = await sb.from('app_settings').upsert(up.map(u => ({ ...u, updated_at: new Date().toISOString() }))); if (error) return toast(errMsg(error)); await loadSettings(); toast('Settings saved'); };
 }
 
 /* ---------- HOTEL SUGGEST-AN-EDIT ---------- */
