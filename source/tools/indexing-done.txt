@@ -225,3 +225,13 @@
 2026-12-29	https://permanentsummervoyages.com/destinations/maldives/
 2026-12-29	https://permanentsummervoyages.com/fr/inspiration/
 2026-12-29	https://permanentsummervoyages.com/inspiration/
+2026-12-30	https://permanentsummervoyages.com/fr/inspiration/entre-amis/
+2026-12-30	https://permanentsummervoyages.com/inspiration/friends-trips/
+2026-12-30	https://permanentsummervoyages.com/fr/inspiration/mariages-et-celebrations/
+2026-12-30	https://permanentsummervoyages.com/inspiration/weddings-and-celebrations/
+2026-12-30	https://permanentsummervoyages.com/fr/inspiration/grandes-familles/
+2026-12-30	https://permanentsummervoyages.com/inspiration/extended-families/
+2026-12-30	https://permanentsummervoyages.com/fr/inspiration/pelerinages/
+2026-12-30	https://permanentsummervoyages.com/inspiration/pilgrimages/
+2026-12-30	https://permanentsummervoyages.com/fr/inspiration/neige-et-montagne/
+2026-12-30	https://permanentsummervoyages.com/inspiration/snow-and-mountains/
