@@ -235,3 +235,13 @@
 2026-12-30	https://permanentsummervoyages.com/inspiration/pilgrimages/
 2026-12-30	https://permanentsummervoyages.com/fr/inspiration/neige-et-montagne/
 2026-12-30	https://permanentsummervoyages.com/inspiration/snow-and-mountains/
+2026-12-31	https://permanentsummervoyages.com/fr/inspiration/soleil-d-hiver/
+2026-12-31	https://permanentsummervoyages.com/inspiration/winter-sun/
+2026-12-31	https://permanentsummervoyages.com/fr/inspiration/safaris-en-groupe/
+2026-12-31	https://permanentsummervoyages.com/inspiration/group-safaris/
+2026-12-31	https://permanentsummervoyages.com/fr/inspiration/escapades-urbaines/
+2026-12-31	https://permanentsummervoyages.com/inspiration/city-breaks/
+2026-12-31	https://permanentsummervoyages.com/fr/offres/
+2026-12-31	https://permanentsummervoyages.com/offers/
+2026-12-31	https://permanentsummervoyages.com/fr/groupes/
+2026-12-31	https://permanentsummervoyages.com/groups/
