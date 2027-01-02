@@ -245,3 +245,11 @@
 2026-12-31	https://permanentsummervoyages.com/offers/
 2026-12-31	https://permanentsummervoyages.com/fr/groupes/
 2026-12-31	https://permanentsummervoyages.com/groups/
+2027-01-02	https://permanentsummervoyages.com/fr/entreprises/
+2027-01-02	https://permanentsummervoyages.com/business/
+2027-01-02	https://permanentsummervoyages.com/fr/a-propos/
+2027-01-02	https://permanentsummervoyages.com/about/
+2027-01-02	https://permanentsummervoyages.com/fr/reserver-un-appel/
+2027-01-02	https://permanentsummervoyages.com/book-a-call/
+2027-01-02	https://permanentsummervoyages.com/fr/devis/
+2027-01-02	https://permanentsummervoyages.com/quote/
